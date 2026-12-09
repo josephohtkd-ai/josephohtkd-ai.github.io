@@ -117,6 +117,8 @@
   .store.apple { background: var(--text); color: #07070c; box-shadow: 0 14px 40px -14px var(--accent); }
   .store.apple:hover { transform: translateY(-3px); box-shadow: 0 20px 50px -14px var(--accent); }
   .store.play { border: 1px solid var(--line); background: rgba(255,255,255,.035); color: var(--muted); cursor: default; position: relative; }
+  .store.gplay { border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.07); color: var(--text); }
+  .store.gplay:hover { transform: translateY(-3px); background: rgba(255,255,255,.12); box-shadow: 0 20px 50px -14px var(--accent); }
   .store.play .soon { position: absolute; top: -9px; right: 12px; font-size: 10px; font-weight: 700; font-style: normal; letter-spacing: .12em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; background: var(--accent); color: #07070c; }
   .help { display: inline-block; margin-top: 18px; font-size: 13px; color: var(--dim); border-bottom: 1px solid transparent; transition: color .2s, border-color .2s; }
   .help:hover { color: var(--text); border-color: var(--dim); }
@@ -229,7 +231,7 @@
         </ul>
         <div class="stores reveal" style="--d:.32s">
           <a class="store apple" href="https://apps.apple.com/us/app/little-tigers-run/id6831287392" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.4-.8 1.5 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1-2.8-4.1ZM13.9 5c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5Z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
-          <div class="store play" aria-label="Google Play, coming soon"><em class="soon">Soon</em><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3 13.5 12l-9.9 9.7c-.3-.2-.5-.6-.5-1V3.3c0-.4.2-.8.5-1Zm11 10.8 2.6 2.5-11.3 6.4 8.7-8.9Zm3.8-3.6 2.6 1.5c.8.5.8 1.6 0 2l-2.7 1.6-2.8-2.6 2.9-2.5ZM5.9 1.9l11.3 6.4-2.6 2.6-8.7-9Z"/></svg><span><small>Coming soon to</small><strong>Google Play</strong></span></div>
+          <a class="store gplay" href="https://play.google.com/store/apps/details?id=com.clintonoh.littletigersrun" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.3 13.5 12l-9.9 9.7c-.3-.2-.5-.6-.5-1V3.3c0-.4.2-.8.5-1Zm11 10.8 2.6 2.5-11.3 6.4 8.7-8.9Zm3.8-3.6 2.6 1.5c.8.5.8 1.6 0 2l-2.7 1.6-2.8-2.6 2.9-2.5ZM5.9 1.9l11.3 6.4-2.6 2.6-8.7-9Z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
         </div>
         <a class="help reveal" style="--d:.4s" href="https://josephohtkd-ai.github.io/littletigers-run-help/">Help &amp; privacy →</a>
       </div>
